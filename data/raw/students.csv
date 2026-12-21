@@ -1,0 +1,41 @@
+student_id,name,gender,age,course,admission_date,marks,attendance_percentage,preferred_skill,placement_status,company,package_lpa
+1001,Aarav Patil,Male,20,BCA,2024-06-10,88.5,92.0,Python,Placed,TCS,350000.0
+1002,Sneha Jadhav,Female,21,BSc CS,2024-06-12,91.0,95.0,Java,Placed,Infosys,420000.0
+1003,Rohan Shinde,Male,22,BCA,2024-06-15,76.5,80.0,Python,Not Placed,,
+1004,Priya More,Female,20,BCA,2024-06-18,84.0,89.0,Data Analytics,Placed,Wipro,380000.0
+1005,Aditya Deshmukh,Male,23,MCA,2024-06-20,67.5,72.0,SQL,Not Placed,,
+1006,Pooja Kale,Female,21,BSc CS,2024-06-22,95.0,98.0,Python,Placed,Accenture,500000.0
+1007,Omkar Pawar,Male,22,BCA,2024-06-25,72.0,75.0,Java,Not Placed,,
+1008,Neha Kulkarni,Female,20,BCA,2024-06-28,89.5,91.0,Data Analytics,Placed,Capgemini,450000.0
+1009,Sahil Chavan,Male,24,MCA,2024-07-01,58.0,62.0,SQL,Not Placed,,
+1010,Isha Joshi,Female,21,BSc CS,2024-07-03,93.0,96.0,Python,Placed,Tech Mahindra,480000.0
+1011,Kunal Gaikwad,Male,22,BCA,2024-07-05,81.0,84.0,Java,Placed,HCL,400000.0
+1012,Rutuja Pawar,Female,20,BCA,2024-07-08,,87.0,Data Analytics,Placed,Cognizant,430000.0
+1013,Akash Suryawanshi,Male,23,MCA,2024-07-10,69.0,,SQL,Not Placed,,
+1014,Mitali Bhosale,Female,21,BSc CS,2024-07-12,87.5,90.0,Python,Placed,Infosys,460000.0
+1015,Pratik Wagh,Male,22,BCA,2024-07-15,74.0,78.0,Java,Not Placed,,
+1016,Sakshi Nair,Female,20,BCA,2024-07-18,90.0,94.0,Data Analytics,Placed,TCS,440000.0
+1017,Rahul Jagtap,Male,25,MCA,2024-07-20,63.5,68.0,SQL,Not Placed,,
+1018,Ananya Shah,Female,21,BSc CS,2024-07-22,96.0,97.0,Python,Placed,Amazon,800000.0
+1019,Nikhil Thorat,Male,22,BCA,2024-07-25,79.0,82.0,Java,Placed,Wipro,390000.0
+1020,Kavya Patil,Female,20,BCA,2024-07-28,85.5,88.0,Data Analytics,Placed,Accenture,470000.0
+1021,Saurabh More,Male,23,MCA,2024-08-01,55.0,59.0,SQL,Not Placed,,
+1022,Manasi Shinde,Female,21,BSc CS,2024-08-03,92.0,93.0,Python,Placed,Capgemini,455000.0
+1023,Vivek Kadam,Male,22,BCA,2024-08-05,77.0,81.0,Java,Not Placed,,
+1024,Aditi Kulkarni,Female,20,BCA,2024-08-08,88.0,90.0,Data Analytics,Placed,HCL,410000.0
+1025,Harsh Pawar,Male,21,BCA,2024-08-10,105.0,85.0,Python,Placed,TCS,360000.0
+1026,Meera Joshi,Female,22,MCA,2024-08-12,82.0,89.0,SQL,Placed,Infosys,440000.0
+1027,Tanmay Chavan,Male,20,BSc CS,2024-08-15,71.0,74.0,Java,Not Placed,,
+1028,Divya Deshmukh,Female,21,BCA,2024-08-18,89.0,92.0,Data Analytics,Placed,Wipro,420000.0
+1029,Yash Gaikwad,Male,22,BCA,2024-08-20,66.0,70.0,Python,Not Placed,,
+1030,Sana Khan,Female,23,MCA,2024-08-22,94.0,96.0,Data Analytics,Placed,Accenture,520000.0
+1031,Riya Kale,Female,20,BCA,2024-08-25,,86.0,Python,Placed,TCS,390000.0
+1032,,Male,22,BCA,2024-08-27,78.0,80.0,Java,Not Placed,,
+1033,Arjun Pawar,Male,19,BSc CS,2024-08-29,83.0,88.0,SQL,Placed,HCL,405000.0
+1034,Nisha More,Female,21,BCA,2024-09-01,91.0,94.0,Python,Placed,Infosys,465000.0
+1034,Nisha More,Female,21,BCA,2024-09-01,91.0,94.0,Python,Placed,Infosys,465000.0
+1036,Kabir Shaikh,Male,22,MCA,2024-09-05,-5.0,76.0,Data Analytics,Not Placed,,
+1037,Pallavi Jadhav,Female,21,BSc CS,2024-09-08,86.0,89.0,Python,Placed,Cognizant,425000.0
+1038,Devendra Patil,Male,22,BCA,2024-09-10,79.0,83.0,Java,Placed,TCS,0.0
+1039,Ira Shinde,Female,20,BCA,2024-09-12,88.0,91.0,Data Analytics,Placed,Wipro,435000.0
+1040,Manav Joshi,Male,22,BCA,2024-09-15,73.0,77.0,SQL,Not Placed,,

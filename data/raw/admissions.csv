@@ -1,0 +1,40 @@
+admission_id,student_id,name,gender,age,course,admission_date,previous_qualification,entrance_score,admission_quota,city,admission_status
+ADM2024001,1001,Aarav Patil,Male,20,BCA,2024-06-10,12th Science/Commerce,75.5,General,Aurangabad,Provisional
+ADM2024002,1002,Sneha Jadhav,Female,21,BSc CS,2024-06-12,12th Science/Commerce,96.2,Management Quota,Thane,Confirmed
+ADM2024003,1003,Rohan Shinde,Male,22,BCA,2024-06-15,12th Science/Commerce,88.4,General,Nanded,Confirmed
+ADM2024004,1004,Priya More,Female,20,BCA,2024-06-18,12th Science/Commerce,83.6,Management Quota,Satara,Provisional
+ADM2024005,1005,Aditya Deshmukh,Male,23,MCA,2024-06-20,BCA/BSc CS,67.6,EWS,Satara,Confirmed
+ADM2024006,1006,Pooja Kale,Female,21,BSc CS,2024-06-22,12th Science/Commerce,67.6,General,Pune,Confirmed
+ADM2024007,1007,Omkar Pawar,Male,22,BCA,2024-06-25,12th Science/Commerce,64.1,CAP Round 3,Satara,Confirmed
+ADM2024008,1008,Neha Kulkarni,Female,20,BCA,2024-06-28,12th Science/Commerce,93.2,OBC,Solapur,Confirmed
+ADM2024009,1009,Sahil Chavan,Male,24,MCA,2024-07-01,BCA/BSc CS,83.6,CAP Round 1,Satara,Confirmed
+ADM2024010,1010,Isha Joshi,Female,21,BSc CS,2024-07-03,12th Science/Commerce,87.5,Management Quota,Thane,Confirmed
+ADM2024011,1011,Kunal Gaikwad,Male,22,BCA,2024-07-05,12th Science/Commerce,62.7,CAP Round 2,Pune,Provisional
+ADM2024012,1012,Rutuja Pawar,Female,20,BCA,2024-07-08,12th Science/Commerce,96.9,Management Quota,Thane,Confirmed
+ADM2024013,1013,Akash Suryawanshi,Male,23,MCA,2024-07-10,BCA/BSc CS,92.0,CAP Round 2,Thane,Confirmed
+ADM2024014,1014,Mitali Bhosale,Female,21,BSc CS,2024-07-12,12th Science/Commerce,69.6,OBC,Nashik,Confirmed
+ADM2024015,1015,Pratik Wagh,Male,22,BCA,2024-07-15,12th Science/Commerce,68.5,OBC,Pune,Provisional
+ADM2024016,1016,Sakshi Nair,Female,20,BCA,2024-07-18,12th Science/Commerce,68.6,OBC,Thane,Confirmed
+ADM2024017,1017,Rahul Jagtap,Male,25,MCA,2024-07-20,BCA/BSc CS,73.0,CAP Round 2,Nashik,Provisional
+ADM2024018,1018,Ananya Shah,Female,21,BSc CS,2024-07-22,12th Science/Commerce,80.9,Management Quota,Nashik,Provisional
+ADM2024019,1019,Nikhil Thorat,Male,22,BCA,2024-07-25,12th Science/Commerce,77.6,OBC,Pune,Confirmed
+ADM2024020,1020,Kavya Patil,Female,20,BCA,2024-07-28,12th Science/Commerce,72.5,EWS,Aurangabad,Provisional
+ADM2024021,1021,Saurabh More,Male,23,MCA,2024-08-01,BCA/BSc CS,84.0,General,Nanded,Confirmed
+ADM2024022,1022,Manasi Shinde,Female,21,BSc CS,2024-08-03,12th Science/Commerce,67.0,CAP Round 2,Solapur,Provisional
+ADM2024023,1023,Vivek Kadam,Male,22,BCA,2024-08-05,12th Science/Commerce,72.5,CAP Round 2,Nanded,Confirmed
+ADM2024024,1024,Aditi Kulkarni,Female,20,BCA,2024-08-08,12th Science/Commerce,75.2,Management Quota,Satara,Confirmed
+ADM2024025,1025,Harsh Pawar,Male,21,BCA,2024-08-10,12th Science/Commerce,78.4,CAP Round 2,Solapur,Confirmed
+ADM2024026,1026,Meera Joshi,Female,22,MCA,2024-08-12,BCA/BSc CS,90.3,CAP Round 2,Satara,Confirmed
+ADM2024027,1027,Tanmay Chavan,Male,20,BSc CS,2024-08-15,12th Science/Commerce,69.2,OBC,Thane,Confirmed
+ADM2024028,1028,Divya Deshmukh,Female,21,BCA,2024-08-18,12th Science/Commerce,80.5,Management Quota,Mumbai,Provisional
+ADM2024029,1029,Yash Gaikwad,Male,22,BCA,2024-08-20,12th Science/Commerce,83.3,OBC,Pune,Confirmed
+ADM2024030,1030,Sana Khan,Female,23,MCA,2024-08-22,BCA/BSc CS,63.7,General,Solapur,Provisional
+ADM2024031,1031,Riya Kale,Female,20,BCA,2024-08-25,12th Science/Commerce,83.9,General,Solapur,Confirmed
+ADM2024032,1032,Unknown Student,Male,22,BCA,2024-08-27,12th Science/Commerce,68.1,OBC,Thane,Confirmed
+ADM2024033,1033,Arjun Pawar,Male,19,BSc CS,2024-08-29,12th Science/Commerce,64.3,General,Aurangabad,Confirmed
+ADM2024034,1034,Nisha More,Female,21,BCA,2024-09-01,12th Science/Commerce,96.2,Management Quota,Nashik,Confirmed
+ADM2024035,1036,Kabir Shaikh,Male,22,MCA,2024-09-05,BCA/BSc CS,96.8,CAP Round 1,Thane,Confirmed
+ADM2024036,1037,Pallavi Jadhav,Female,21,BSc CS,2024-09-08,12th Science/Commerce,91.1,OBC,Kolhapur,Confirmed
+ADM2024037,1038,Devendra Patil,Male,22,BCA,2024-09-10,12th Science/Commerce,73.0,EWS,Nashik,Confirmed
+ADM2024038,1039,Ira Shinde,Female,20,BCA,2024-09-12,12th Science/Commerce,65.5,EWS,Pune,Confirmed
+ADM2024039,1040,Manav Joshi,Male,22,BCA,2024-09-15,12th Science/Commerce,86.6,CAP Round 2,Nashik,Confirmed

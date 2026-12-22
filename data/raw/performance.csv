@@ -1,0 +1,40 @@
+performance_id,student_id,name,course,preferred_skill,internal_marks_40,external_marks_60,total_marks_100,sgpa,grade,result_status
+PERF001,1001,Aarav Patil,BCA,Python,34.3,54.2,88.5,8.85,A+,Pass
+PERF002,1002,Sneha Jadhav,BSc CS,Java,34.1,55.7,89.8,8.98,A+,Pass
+PERF003,1003,Rohan Shinde,BCA,Python,29.0,46.2,75.2,7.52,A,Pass
+PERF004,1004,Priya More,BCA,Data Analytics,33.2,47.1,80.3,8.03,A+,Pass
+PERF005,1005,Aditya Deshmukh,MCA,SQL,28.9,43.2,72.1,7.21,A,Pass
+PERF006,1006,Pooja Kale,BSc CS,Python,40.0,55.6,95.6,9.56,O,Pass
+PERF007,1007,Omkar Pawar,BCA,Java,25.8,40.7,66.5,6.65,B+,Pass
+PERF008,1008,Neha Kulkarni,BCA,Data Analytics,35.9,50.0,85.9,8.59,A+,Pass
+PERF009,1009,Sahil Chavan,MCA,SQL,22.7,35.5,58.2,5.82,B,Pass
+PERF010,1010,Isha Joshi,BSc CS,Python,35.5,57.2,92.7,9.27,O,Pass
+PERF011,1011,Kunal Gaikwad,BCA,Java,30.1,44.7,74.8,7.48,A,Pass
+PERF012,1012,Rutuja Pawar,BCA,Data Analytics,23.0,36.1,59.1,5.91,B,Pass
+PERF013,1013,Akash Suryawanshi,MCA,SQL,30.3,39.2,69.5,6.95,B+,Pass
+PERF014,1014,Mitali Bhosale,BSc CS,Python,33.9,53.7,87.6,8.76,A+,Pass
+PERF015,1015,Pratik Wagh,BCA,Java,29.7,41.8,71.5,7.15,A,Pass
+PERF016,1016,Sakshi Nair,BCA,Data Analytics,37.2,55.5,92.7,9.27,O,Pass
+PERF017,1017,Rahul Jagtap,MCA,SQL,24.6,37.2,61.8,6.18,B+,Pass
+PERF018,1018,Ananya Shah,BSc CS,Python,40.0,60.0,100.0,10.0,O,Pass
+PERF019,1019,Nikhil Thorat,BCA,Java,34.4,44.5,78.9,7.89,A,Pass
+PERF020,1020,Kavya Patil,BCA,Data Analytics,32.7,50.0,82.7,8.27,A+,Pass
+PERF021,1021,Saurabh More,MCA,SQL,22.0,29.9,51.9,5.19,B,Pass
+PERF022,1022,Manasi Shinde,BSc CS,Python,35.6,58.6,94.2,9.42,O,Pass
+PERF023,1023,Vivek Kadam,BCA,Java,29.5,49.2,78.7,7.87,A,Pass
+PERF024,1024,Aditi Kulkarni,BCA,Data Analytics,32.4,50.9,83.3,8.33,A+,Pass
+PERF025,1025,Harsh Pawar,BCA,Python,40.0,60.0,100.0,10.0,O,Pass
+PERF026,1026,Meera Joshi,MCA,SQL,32.8,51.7,84.5,8.45,A+,Pass
+PERF027,1027,Tanmay Chavan,BSc CS,Java,25.7,43.0,68.7,6.87,B+,Pass
+PERF028,1028,Divya Deshmukh,BCA,Data Analytics,34.3,53.6,87.9,8.79,A+,Pass
+PERF029,1029,Yash Gaikwad,BCA,Python,28.8,37.5,66.3,6.63,B+,Pass
+PERF030,1030,Sana Khan,MCA,Data Analytics,36.0,53.1,89.1,8.91,A+,Pass
+PERF031,1031,Riya Kale,BCA,Python,21.9,39.2,61.1,6.11,B+,Pass
+PERF032,1032,Unknown Student,BCA,Java,31.1,50.0,81.1,8.11,A+,Pass
+PERF033,1033,Arjun Pawar,BSc CS,SQL,36.1,50.9,87.0,8.7,A+,Pass
+PERF034,1034,Nisha More,BCA,Python,34.9,53.3,88.2,8.82,A+,Pass
+PERF035,1036,Kabir Shaikh,MCA,Data Analytics,10.0,15.0,25.0,2.5,C,Fail
+PERF036,1037,Pallavi Jadhav,BSc CS,Python,36.0,53.4,89.4,8.94,A+,Pass
+PERF037,1038,Devendra Patil,BCA,Java,30.0,50.6,80.6,8.06,A+,Pass
+PERF038,1039,Ira Shinde,BCA,Data Analytics,36.6,55.9,92.5,9.25,O,Pass
+PERF039,1040,Manav Joshi,BCA,SQL,28.4,46.0,74.4,7.44,A,Pass

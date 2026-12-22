@@ -1,0 +1,40 @@
+placement_id,student_id,name,course,preferred_skill,placement_status,company,job_role,package_inr,work_location,offer_date
+PLC001,1001,Aarav Patil,BCA,Python,Placed,TCS,Python Developer,350000.0,Bengaluru,2026-02-07
+PLC002,1002,Sneha Jadhav,BSc CS,Java,Placed,Infosys,Java Developer,420000.0,Navi Mumbai,2026-05-10
+PLC003,1003,Rohan Shinde,BCA,Python,Not Placed,,,,,
+PLC004,1004,Priya More,BCA,Data Analytics,Placed,Wipro,Data Analyst,380000.0,Navi Mumbai,2026-05-07
+PLC005,1005,Aditya Deshmukh,MCA,SQL,Not Placed,,,,,
+PLC006,1006,Pooja Kale,BSc CS,Python,Placed,Accenture,Python Developer,500000.0,Hyderabad,2026-02-19
+PLC007,1007,Omkar Pawar,BCA,Java,Not Placed,,,,,
+PLC008,1008,Neha Kulkarni,BCA,Data Analytics,Placed,Capgemini,Data Analyst,450000.0,Navi Mumbai,2026-04-28
+PLC009,1009,Sahil Chavan,MCA,SQL,Not Placed,,,,,
+PLC010,1010,Isha Joshi,BSc CS,Python,Placed,Tech Mahindra,Python Developer,480000.0,Navi Mumbai,2026-04-23
+PLC011,1011,Kunal Gaikwad,BCA,Java,Placed,HCL,Java Developer,400000.0,Navi Mumbai,2026-05-06
+PLC012,1012,Rutuja Pawar,BCA,Data Analytics,Placed,Cognizant,Data Analyst,430000.0,Mumbai,2026-04-13
+PLC013,1013,Akash Suryawanshi,MCA,SQL,Not Placed,,,,,
+PLC014,1014,Mitali Bhosale,BSc CS,Python,Placed,Infosys,Python Developer,460000.0,Hyderabad,2026-02-08
+PLC015,1015,Pratik Wagh,BCA,Java,Not Placed,,,,,
+PLC016,1016,Sakshi Nair,BCA,Data Analytics,Placed,TCS,Data Analyst,440000.0,Pune,2026-02-01
+PLC017,1017,Rahul Jagtap,MCA,SQL,Not Placed,,,,,
+PLC018,1018,Ananya Shah,BSc CS,Python,Placed,Amazon,Python Developer,800000.0,Bengaluru,2026-04-06
+PLC019,1019,Nikhil Thorat,BCA,Java,Placed,Wipro,Java Developer,390000.0,Pune,2026-03-21
+PLC020,1020,Kavya Patil,BCA,Data Analytics,Placed,Accenture,Data Analyst,470000.0,Hyderabad,2026-03-09
+PLC021,1021,Saurabh More,MCA,SQL,Not Placed,,,,,
+PLC022,1022,Manasi Shinde,BSc CS,Python,Placed,Capgemini,Python Developer,455000.0,Bengaluru,2026-04-04
+PLC023,1023,Vivek Kadam,BCA,Java,Not Placed,,,,,
+PLC024,1024,Aditi Kulkarni,BCA,Data Analytics,Placed,HCL,Data Analyst,410000.0,Hyderabad,2026-02-24
+PLC025,1025,Harsh Pawar,BCA,Python,Placed,TCS,Python Developer,360000.0,Navi Mumbai,2026-04-24
+PLC026,1026,Meera Joshi,MCA,SQL,Placed,Infosys,SQL / BI Executive,440000.0,Bengaluru,2026-02-16
+PLC027,1027,Tanmay Chavan,BSc CS,Java,Not Placed,,,,,
+PLC028,1028,Divya Deshmukh,BCA,Data Analytics,Placed,Wipro,Data Analyst,420000.0,Navi Mumbai,2026-02-16
+PLC029,1029,Yash Gaikwad,BCA,Python,Not Placed,,,,,
+PLC030,1030,Sana Khan,MCA,Data Analytics,Placed,Accenture,Data Analyst,520000.0,Pune,2026-02-04
+PLC031,1031,Riya Kale,BCA,Python,Placed,TCS,Python Developer,390000.0,Pune,2026-03-03
+PLC032,1032,Unknown Student,BCA,Java,Not Placed,,,,,
+PLC033,1033,Arjun Pawar,BSc CS,SQL,Placed,HCL,SQL / BI Executive,405000.0,Bengaluru,2026-05-14
+PLC034,1034,Nisha More,BCA,Python,Placed,Infosys,Python Developer,465000.0,Bengaluru,2026-01-22
+PLC035,1036,Kabir Shaikh,MCA,Data Analytics,Not Placed,,,,,
+PLC036,1037,Pallavi Jadhav,BSc CS,Python,Placed,Cognizant,Python Developer,425000.0,Hyderabad,2026-03-22
+PLC037,1038,Devendra Patil,BCA,Java,Placed,TCS,Java Developer,0.0,Hyderabad,2026-01-31
+PLC038,1039,Ira Shinde,BCA,Data Analytics,Placed,Wipro,Data Analyst,435000.0,Navi Mumbai,2026-02-16
+PLC039,1040,Manav Joshi,BCA,SQL,Not Placed,,,,,

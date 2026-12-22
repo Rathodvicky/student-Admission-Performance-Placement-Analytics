@@ -1,0 +1,40 @@
+attendance_id,student_id,name,course,semester,total_classes,classes_attended,classes_absent,attendance_percentage,attendance_status
+ATT001,1001,Aarav Patil,BCA,Sem 4,120,110,10,92.0,Eligible
+ATT002,1002,Sneha Jadhav,BSc CS,Sem 4,120,114,6,95.0,Eligible
+ATT003,1003,Rohan Shinde,BCA,Sem 4,120,96,24,80.0,Eligible
+ATT004,1004,Priya More,BCA,Sem 4,120,107,13,89.0,Eligible
+ATT005,1005,Aditya Deshmukh,MCA,Sem 2,120,86,34,72.0,Shortage
+ATT006,1006,Pooja Kale,BSc CS,Sem 4,120,118,2,98.0,Eligible
+ATT007,1007,Omkar Pawar,BCA,Sem 4,120,90,30,75.0,Eligible
+ATT008,1008,Neha Kulkarni,BCA,Sem 4,120,109,11,91.0,Eligible
+ATT009,1009,Sahil Chavan,MCA,Sem 2,120,74,46,62.0,Shortage
+ATT010,1010,Isha Joshi,BSc CS,Sem 4,120,115,5,96.0,Eligible
+ATT011,1011,Kunal Gaikwad,BCA,Sem 4,120,101,19,84.0,Eligible
+ATT012,1012,Rutuja Pawar,BCA,Sem 4,120,104,16,87.0,Eligible
+ATT013,1013,Akash Suryawanshi,MCA,Sem 2,120,90,30,75.0,Eligible
+ATT014,1014,Mitali Bhosale,BSc CS,Sem 4,120,108,12,90.0,Eligible
+ATT015,1015,Pratik Wagh,BCA,Sem 4,120,94,26,78.0,Eligible
+ATT016,1016,Sakshi Nair,BCA,Sem 4,120,113,7,94.0,Eligible
+ATT017,1017,Rahul Jagtap,MCA,Sem 2,120,82,38,68.0,Shortage
+ATT018,1018,Ananya Shah,BSc CS,Sem 4,120,116,4,97.0,Eligible
+ATT019,1019,Nikhil Thorat,BCA,Sem 4,120,98,22,82.0,Eligible
+ATT020,1020,Kavya Patil,BCA,Sem 4,120,106,14,88.0,Eligible
+ATT021,1021,Saurabh More,MCA,Sem 2,120,71,49,59.0,Shortage
+ATT022,1022,Manasi Shinde,BSc CS,Sem 4,120,112,8,93.0,Eligible
+ATT023,1023,Vivek Kadam,BCA,Sem 4,120,97,23,81.0,Eligible
+ATT024,1024,Aditi Kulkarni,BCA,Sem 4,120,108,12,90.0,Eligible
+ATT025,1025,Harsh Pawar,BCA,Sem 4,120,102,18,85.0,Eligible
+ATT026,1026,Meera Joshi,MCA,Sem 2,120,107,13,89.0,Eligible
+ATT027,1027,Tanmay Chavan,BSc CS,Sem 4,120,89,31,74.0,Shortage
+ATT028,1028,Divya Deshmukh,BCA,Sem 4,120,110,10,92.0,Eligible
+ATT029,1029,Yash Gaikwad,BCA,Sem 4,120,84,36,70.0,Shortage
+ATT030,1030,Sana Khan,MCA,Sem 2,120,115,5,96.0,Eligible
+ATT031,1031,Riya Kale,BCA,Sem 4,120,103,17,86.0,Eligible
+ATT032,1032,Unknown Student,BCA,Sem 4,120,96,24,80.0,Eligible
+ATT033,1033,Arjun Pawar,BSc CS,Sem 4,120,106,14,88.0,Eligible
+ATT034,1034,Nisha More,BCA,Sem 4,120,113,7,94.0,Eligible
+ATT035,1036,Kabir Shaikh,MCA,Sem 2,120,91,29,76.0,Eligible
+ATT036,1037,Pallavi Jadhav,BSc CS,Sem 4,120,107,13,89.0,Eligible
+ATT037,1038,Devendra Patil,BCA,Sem 4,120,100,20,83.0,Eligible
+ATT038,1039,Ira Shinde,BCA,Sem 4,120,109,11,91.0,Eligible
+ATT039,1040,Manav Joshi,BCA,Sem 4,120,92,28,77.0,Eligible
